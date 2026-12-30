@@ -1107,8 +1107,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 ['click','keydown','touchstart'].forEach(t=>document.addEventListener(t,()=>{if(cur)bumpIdle()},{passive:true}));
 
 /* ================= database layer (Supabase) ================= */
-const SUPABASE_URL=https://jkimyskaefjmiqtbbaeq.supabase.co/rest/v1/;
-const SUPABASE_ANON_KEY=sb_publishable_l9724b997muW7wWM8eccVA_-4tade6e;
+const SUPABASE_URL='https://jkimyskaefjmiqtbbaeq.supabase.co/rest/v1/';
+const SUPABASE_ANON_KEY='sb_publishable_l9724b997muW7wWM8eccVA_-4tade6e';
 const BUCKET='hr-documents';
 const MAXPDF=15*1024*1024;
 const ASSETS=true;
